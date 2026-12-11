@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there 👋 I'm **Chengtian Liang** (梁丞天)
+# Hi there 👋 I'm **Chengtian Liang**
 
-### Founder @ Meaworm Tech (杭州量体虫科技) · Physics @ HZNU
+### Founder @ Meaworm Tech · Physics @ HZNU
 
 *Verifiable Physics AI · Open-Weight LLMs · Agentic Verification · Local-First STEM Systems*
 
@@ -20,7 +20,7 @@
 
 ## 🙋‍♂️ About Me
 
-- 🚀 Founder of **Hangzhou Meaworm Tech (杭州量体虫科技)**, building verifiable AI systems for real physics and STEM education.
+- 🚀 Founder of **Hangzhou Meaworm Tech**, building verifiable AI systems for real physics and STEM education.
 - 🎓 Physics undergraduate at **Hangzhou Normal University (HZNU)**, Zhejiang, China.
 - 🔭 **Currently working on:**
   - **[QuanLLM-4-Zinc (27B, Apache-2.0)](https://huggingface.co/meaworm/QuanLLM-4-Zinc)** — open-weight physics LLM engineered for single-GPU local inference and rigorous derivation.
