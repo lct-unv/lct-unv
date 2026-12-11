@@ -64,7 +64,6 @@
 <p align="center">
   <a href="https://quanllm.com"><img src="https://img.shields.io/badge/Website-quanllm.com-0066DD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://huggingface.co/meaworm/QuanLLM-4-Zinc"><img src="https://img.shields.io/badge/Hugging%20Face-QuanLLM-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-  <a href="https://x.com/ChtianLia30683"><img src="https://img.shields.io/badge/X-Chengtian%20Liang-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:ctliang@quanllm.com"><img src="https://img.shields.io/badge/Email-ctliang%40quanllm.com-00A8E8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/lct-unv"><img src="https://img.shields.io/badge/GitHub-lct--unv-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
